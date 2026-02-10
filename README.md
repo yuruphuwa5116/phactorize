@@ -29,6 +29,10 @@ $2^2 \cdot 3^5$ のように式で入力した場合は式の計算結果が加�
 
 ```sh
 python3 main.py
+
+# or
+
+python3 standalone.py
 ```
 
 ## 追加予定機能

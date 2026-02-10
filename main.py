@@ -5,8 +5,8 @@ import time
 from phactrize.globals import get_globals
 from phactrize.game.rank import Ranking
 from phactrize.game.menu import Menu
-from phactrize.analyze import calculate,construct_fact_pair,construct_syntax
-from phactrize.mathf import int_div,is_prime
+from phactrize.analyze import calculate,construct_syntax
+from phactrize.mathf import int_div
 
 
 def main_game():
